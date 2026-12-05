@@ -1,3 +1,6 @@
 User-agent: *
 Allow: /
 Sitemap: https://ggadielggtv-ux.github.io/adiel-web/sitemap.xml
+
+Disallow: /adiel-web/pvecf9136defca7d45d05a641c/
+Disallow: /pvecf9136defca7d45d05a641c/
